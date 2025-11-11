@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta http-equiv="X-UA-Compatible" content="ie=edge" />
+    <title>HTML + CSS</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <h1>Find the ghost!!!</h1>
+    <div>
+      <p>Attempts to find: <span id="counter">0</span></p>
+      <p>Ghost found: <span id="winCount">0</span></p>
+    <main>
+      <!-- where the game happens -->
+      <div class="box-wrapper">
+        <div class="ghost-space">
+          <img id="ghost1" src="images/ghost.png" />
+        </div>
+        <img
+          src="images/gift.png"
+          onmouseenter="showGhost('ghost1')"
+          onmouseleave="hideghost('ghost1')"
+        />
+      </div>
+
+      <div class="box-wrapper">
+        <div class="ghost-space">
+          <img id="ghost2" src="images/ghost.png" />
+        </div>
+        <img
+          src="images/gift.png"
+          onmouseenter="showGhost('ghost2')"
+          onmouseleave="hideghost('ghost2')"
+        />
+      </div>
+
+      <div class="box-wrapper">
+        <div class="ghost-space">
+          <img id="ghost3" src="images/ghost.png" />
+        </div>
+        <img
+          src="images/gift.png"
+          onmouseenter="showGhost('ghost3')"
+          onmouseleave="hideghost('ghost3')"
+        />
+      </div>
+
+      <div class="box-wrapper">
+        <div class="ghost-space">
+          <img id="ghost4" src="images/ghost.png" />
+        </div>
+        <img
+          src="images/gift.png"
+          onmouseenter="showGhost('ghost4')"
+          onmouseleave="hideghost('ghost4')"
+        />
+      </div>
+
+      <div class="box-wrapper">
+        <div class="ghost-space">
+          <img id="ghost5" src="images/ghost.png" />
+        </div>
+        <img
+          src="images/gift.png"
+          onmouseenter="showGhost('ghost5')"
+          onmouseleave="hideghost('ghost5')"
+        />
+      </div>
+    </main>
+
+    <script src="scripts.js"></script>
+  </body>
+</html>
